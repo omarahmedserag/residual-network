@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and generated models
+data/
+datasets/
+models/
+*.h5
+*.keras
+*.tflite
+
+# Operating systems
+.DS_Store
+Thumbs.db
